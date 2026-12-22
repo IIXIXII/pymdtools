@@ -36,7 +36,7 @@ Issues = "https://github.com/IIXIXII/pymdtools/issues"
 Source = "https://github.com/IIXIXII/pymdtools"
 
 [project.optional-dependencies]
-pdf = ["playwright>=1.48,<2", "pypdf>=6.19,<7"]
+pdf = ["playwright>=1.48,<2", "pypdf>=6.19,<8"]
 
 [dependency-groups]
 dev = [
